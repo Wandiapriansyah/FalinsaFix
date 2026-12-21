@@ -56,11 +56,13 @@ body {
 .cover-section {
   position: relative;
   width: 100%;
-  min-height: 100vh;
+  height: 100dvh;
+  max-height: 100vh;
+  overflow: hidden;
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 2.5rem 1.25rem;
+  padding: 1.25rem;
   background-color: var(--bg-olive);
   background-image: url('assets/images/bg-green.webp');
   background-size: cover;
@@ -96,7 +98,7 @@ body {
   flex-direction: column;
   align-items: center;
   text-align: center;
-  gap: 2.25rem;
+  gap: 1.4rem;
 }
 
 /* Header */
@@ -108,8 +110,8 @@ body {
 
 .subtitle-script {
   font-family: 'Great Vibes', cursive;
-  font-size: clamp(2rem, 6vw, 2.7rem);
-  line-height: 1.1;
+  font-size: clamp(2.2rem, 7vw, 2.9rem);
+  line-height: 1.05;
   color: var(--text-cream);
   font-weight: 400;
 }
@@ -117,19 +119,20 @@ body {
 .subtitle-serif {
   font-family: 'Playfair Display', serif;
   font-style: italic;
-  font-size: clamp(1.05rem, 3.5vw, 1.35rem);
-  letter-spacing: 0.14em;
+  font-size: clamp(1.05rem, 3.6vw, 1.35rem);
+  letter-spacing: 0.16em;
   color: var(--text-soft);
-  margin-top: 0.15rem;
+  margin-top: 0.2rem;
 }
 
 .couple-names {
   font-family: 'Great Vibes', cursive;
-  font-size: clamp(3.1rem, 11vw, 4.4rem);
+  font-size: clamp(3rem, 11.5vw, 4.5rem);
   font-weight: 400;
   line-height: 1.15;
   color: var(--text-cream);
-  margin-top: 1.35rem;
+  margin: 3.8rem 0 2.8rem;
+  white-space: nowrap;
   text-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
 }
 
@@ -222,8 +225,8 @@ body {
 
 .seal-initials {
   position: absolute;
-  bottom: 22%;
-  left: 50%;
+  bottom: 28%;
+  left: 51%;
   transform: translateX(-50%);
   font-family: 'Playfair Display', serif;
   font-size: 0.6rem;
@@ -241,7 +244,7 @@ body {
 .envelope-flower {
   position: absolute;
   right: 12px;
-  bottom: 109px;
+  bottom: 0px;
   width: 78px;
   height: auto;
   z-index: 4;
@@ -290,8 +293,9 @@ body {
 
 .hero-stage {
   position: relative;
-  width: min(440px, 94vw);
+  width: min(440px, 86vw);
   aspect-ratio: 440 / 560;
+  container-type: inline-size;
 }
 
 .hero-envelope-back {
@@ -306,8 +310,8 @@ body {
 /* Lace card */
 .lace-card {
   position: absolute;
-  top: -43px;
-  right: -30px;
+  top: -7.7%;
+  right: -6.8%;
   width: 100%;
   height: 97%;
   padding: 16px;
@@ -325,18 +329,18 @@ body {
   font-family: 'Cormorant Garamond', serif;
   font-weight: 600;
   letter-spacing: 0.14em;
-  font-size: clamp(0.8rem, 3vw, 1rem);
+  font-size: 4cqw;
   z-index: 2;
 }
 
 .hero-name-1 {
   position: absolute;
-  top: 25%;
-  right: 25%;
+  top: 24%;
+  right: 22%;
   color: #7a3a2a;
-  font-family: Blosta Script;
+  font-family: 'Blosta Script';
   font-weight: 400;
-  font-size: 33px;
+  font-size: 9cqw;
   line-height: 1;
   z-index: 2;
 }
@@ -348,19 +352,19 @@ body {
   color: #7a3a2a;
   font-family: 'Cormorant Garamond', serif;
   font-style: italic;
-  font-size: 1.1rem;
+  font-size: 4.5cqw;
   line-height: 1;
   z-index: 2;
 }
 
 .hero-name-2 {
   position: absolute;
-  top: 40%;
-  right: 18%;
+  top: 42%;
+  right: 16%;
   color: #7a3a2a;
   font-family: 'Blosta Script';
   font-weight: 400;
-  font-size: 30px;
+  font-size: 8.5cqw;
   line-height: 1;
   z-index: 2;
 }
@@ -384,7 +388,7 @@ body {
 .date-doily {
   position: absolute;
   left: 32%;
-  top: 56%;
+  top: 51%;
   width: 34%;
   z-index: 3;
   display: flex;
@@ -394,9 +398,9 @@ body {
 .date-doily img { width: 100%; display: block; }
 .date-text {
   position: absolute;
-  top: 25%;
+  top: 30%;
   font-family: 'Cormorant Garamond', serif;
-  font-size: clamp(1rem, 4.5vw, 1.4rem);
+  font-size: 5.8cqw;
   letter-spacing: 0.12em;
   color: #7a3a2a;
 }
@@ -424,7 +428,7 @@ body {
 
 .hero-bouquet {
   position: absolute;
-  right: -36px;
+  right: -8%;
   bottom: 0%;
   width: 50%;
   z-index: 6;
@@ -459,6 +463,7 @@ body {
   position: relative;
   width: min(440px, 94vw);
   aspect-ratio: 440 / 800;
+  container-type: inline-size;
 }
 
 .quote-doily {
@@ -479,7 +484,7 @@ body {
   text-align: center;
   font-family: 'Cormorant Garamond', serif;
   font-style: italic;
-  font-size: 12px;
+  font-size: 4cqw;
   line-height: 1.7;
   color: #6b2f25;
   z-index: 2;
@@ -494,7 +499,7 @@ body {
   font-family: 'Cormorant Garamond', serif;
   font-style: italic;
   font-weight: 600;
-  font-size: 1.05rem;
+  font-size: 4.2cqw;
   color: #6b2f25;
   z-index: 2;
 }
@@ -534,7 +539,7 @@ body {
   position: relative;
   min-height: 100vh;
   padding: 4rem 1.25rem 5rem;
-  background: #6e4a36 url('assets/images/Desain tanpa judul (2).webp') center/cover;
+  background: #6e4a36 url('assets/images/bg-coklat.webp');
   color: var(--text-cream);
   display: flex;
   flex-direction: column;
@@ -640,7 +645,7 @@ body {
 /* ===================== SECTION 6: COUNTDOWN & DRESS CODE ===================== */
 .countdown-section {
   position: relative;
-  background: #6e4a36 url('assets/images/Desain tanpa judul (2).webp') center/cover;
+  background: #6e4a36 url('assets/images/bg-coklat.webp') center;
   color: #f8ecd8;
   text-align: center;
   padding: 4.5rem 1rem 2.5rem;
@@ -703,7 +708,7 @@ body {
 .dresscode-section { padding-bottom: 3rem; }
 
 .rsvp-section {
-  background: #6e4a36 url('assets/images/Desain tanpa judul (2).webp') center/cover;
+  background: #6e4a36 url('assets/images/bg-coklat.webp');
   padding: 2.5rem 1.1rem 3rem;
   border-radius: 10px 10px 0 0;
 }
@@ -857,12 +862,12 @@ body {
 }
 
 .gift-flower {
-  position: absolute;
-  left: -14%;
-  bottom: -6%;
-  width: 34%;
+  display: block;
+  margin: .4rem auto 1rem;
+  width: min(220px, 60vw);
+  height: auto;
+  filter: brightness(0);
   pointer-events: none;
-  z-index: 3;
 }
 
 /* ===================== SECTION 9: GALLERY ===================== */
@@ -969,22 +974,59 @@ body {
 
 @media (max-width: 380px) {
   .cover-container { gap: 1.6rem; }
+  .hero-name-1 { right: 28%; }
+  .hero-name-2 { right: 22%; }
   .cd-item { min-width: 3.3rem; }
   .gift-bank-row { flex-direction: column; align-items: flex-start; }
   .rsvp-card { padding: 1.5rem 1.1rem; }
 }
 
+@media (min-width: 425px) {
+  .hero-stage { width: min(400px, 88vw); }
+  .quote-stage { width: min(410px, 90vw); }
+}
+
 @media (min-width: 768px) {
-  .cover-container { max-width: 480px; }
-  .hero-section { min-height: auto; padding: 4.5rem 1.5rem 5rem; }
-  .hero-stage { width: 440px; }
-  .hero-name-1, .hero-name-2 { font-size: 3.4rem; }
-  .quote-section { min-height: auto; padding: 4.5rem 1.5rem; }
-  .quote-stage { width: 440px; }
-  .quote-text { font-size: 1.02rem; line-height: 1.75; }
-  .couple-intro, .person { max-width: 560px; }
-  .rsvp-card { max-width: 520px; padding: 2.5rem 2.2rem 2rem; }
+  .cover-container { max-width: 520px; }
+  .hero-section { min-height: 100vh; padding: 4.5rem 1.5rem 5rem; }
+  .hero-stage { width: 500px; }
+  .quote-section { min-height: 100vh; padding: 4.5rem 1.5rem; }
+  .quote-stage { width: 500px; }
+  .couple-intro, .person { max-width: 580px; }
+  .rsvp-card { max-width: 540px; padding: 2.5rem 2.2rem 2rem; }
   .gallery-grid { max-width: 620px; gap: 1rem; }
   .gallery-col { gap: 1rem; }
-  .closing-content { max-width: 540px; }
+  .closing-content { max-width: 560px; }
+}
+
+@media (min-width: 1024px) {
+  .cover-container { max-width: 560px; }
+  .hero-stage { width: 540px; }
+  .quote-stage { width: 540px; }
+  .couple-intro, .person { max-width: 640px; }
+  .rsvp-card { max-width: 600px; padding: 2.8rem 2.6rem 2.2rem; }
+  .gallery-grid { max-width: 720px; gap: 1.2rem; }
+  .gallery-col { gap: 1.2rem; }
+  .closing-content { max-width: 620px; }
+}
+
+@media (min-width: 1440px) {
+  .cover-container { max-width: 600px; }
+  .hero-stage { width: 580px; }
+  .quote-stage { width: 580px; }
+  .couple-intro, .person { max-width: 680px; }
+  .rsvp-card { max-width: 640px; }
+  .gallery-grid { max-width: 780px; }
+  .closing-content { max-width: 660px; }
+}
+
+/* Ornamen Dress Code */
+.dresscode-section { position: relative; }
+.dresscode-ornament {
+  display: block;
+  margin: 0 auto 1.2rem;
+  width: min(260px, 70vw);
+  height: auto;
+  filter: brightness(0);
+  pointer-events: none;
 }
