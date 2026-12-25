@@ -9,15 +9,15 @@
 <meta property="og:site_name" content="Digiwed">
 <meta property="og:title" content="Falinsa &amp; Faris - Digiwed">
 <meta property="og:description" content="Hi, You're invited to our wedding ceremony - Falinsa &amp; Faris Wedding - Saturday, January 9th 2027">
-<meta property="og:image" content="assets/images/og-image.webp">
+<meta property="og:image" content="https://app.digiwed-invitation.com/storage-file/templates/falinsa-faris-template-8aT2/assets/images/og-image.webp">
 <meta property="og:url" content="https://app.digiwed-invitation.com/invite/falinsa-faris">
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=28" />
 </head>
 <body>
   <!-- SECTION 1: COVER / ENVELOPE -->
@@ -28,7 +28,7 @@
       <header class="cover-header">
         <p class="subtitle-script">We’re</p>
         <p class="subtitle-serif">Getting Married</p>
-        <h1 class="couple-names">Falin &amp; Faris</h1>
+        <h1 class="couple-names">Falin <span class="couple-amp-cover">&amp;</span> Faris</h1>
       </header>
 
       <div class="guest-info">
@@ -46,7 +46,7 @@
           <!-- Pink Lace Envelope using local assets -->
           <div class="envelope-asset-wrap">
             <img
-              src="assets/images/envelop-close.png"
+              src="assets/images/envelop-close-fix.png"
               alt="Amplop Undangan"
               class="envelope-img"
             />
@@ -84,6 +84,7 @@
         <p class="hero-eyebrow reveal" style="--d:.55s">THE WEDDING OF</p>
         <p class="hero-name-1 reveal" style="--d:.65s">Falin</p>
         <p class="hero-and reveal" style="--d:.7s">and</p>
+        <!-- <p class="hero-and reveal" style="--d:.7s"><b>and</b></p> -->
         <p class="hero-name-2 reveal" style="--d:.75s">Faris</p>
 
         <!-- Arch photo (ganti src dengan foto pasangan) -->
@@ -95,7 +96,7 @@
         <!-- Heart doily date -->
         <div class="date-doily reveal" style="--d:1.1s">
           <img src="assets/images/love-1.webp" alt="" aria-hidden="true" />
-          <span class="date-text">31.02.27</span>
+          <span class="date-text">31.01.27</span>
         </div>
 
         <!-- Envelope front pocket -->
@@ -111,14 +112,25 @@
     <section id="quote-section" class="quote-section" aria-label="Ayat Ar-Rum 21">
       <div class="quote-stage">
         <img class="quote-doily scroll-reveal" src="assets/images/bf9396adc4ecbdb7834ebf38cc4a6304.png" alt="" aria-hidden="true" />
-        <p class="quote-text scroll-reveal">“Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang. Sungguh, pada yang demikian itu benar-benar terdapat tanda-tanda (kebesaran Allah) bagi kaum yang berpikir.”</p>
+        <p class="quote-text scroll-reveal">
+          “Dan di antara tanda-tanda<br />
+          (kebesaran)-Nya ialah Dia menciptakan<br />
+          pasangan-pasangan untukmu dari<br />
+          jenismu sendiri, agar kamu cenderung<br />
+          dan merasa tenteram kepadanya, dan<br />
+          Dia menjadikan di antaramu rasa kasih<br />
+          dan sayang. Sungguh, pada yang<br />
+          demikian itu benar-benar terdapat<br />
+          tanda-tanda (kebesaran Allah) bagi<br />
+          kaum yang berpikir.”
+        </p>
         <p class="quote-source scroll-reveal">QS. Ar-Rum 21</p>
         <img class="quote-flower scroll-reveal" src="assets/images/bunga-2.webp" alt="" aria-hidden="true" />
       </div>
       <div class="sparkles" aria-hidden="true">
-        <img src="assets/images/spark-kuning.webp" alt="" style="--x:78%;--y:72%;--s:4.6rem" />
-        <img src="assets/images/spark-kuning.webp" alt="" style="--x:90%;--y:78%;--s:3.8rem" />
-        <img src="assets/images/spark-kuning.webp" alt="" style="--x:74%;--y:84%;--s:3.5rem" />
+        <img src="assets/images/spark-kuning.webp" alt="" style="--x:68%;--y:68%;--s:7rem" />
+        <!-- <img src="assets/images/spark-kuning.webp" alt="" style="--x:90%;--y:78%;--s:3.8rem" /> -->
+        <!-- <img src="assets/images/spark-kuning.webp" alt="" style="--x:74%;--y:84%;--s:3.5rem" /> -->
       </div>
     </section>
 
@@ -126,7 +138,12 @@
     <section id="couple-section" class="couple-section" aria-label="Mempelai">
       <div class="couple-intro scroll-reveal">
         <p class="bismillah" lang="ar">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</p>
-        <p class="intro-text">Dengan memohon rahmat dan ridho Allah SWT, serta tanpa mengurangi rasa hormat, kami bermaksud mengundang Bapak/Ibu/Saudara/i untuk berkenan hadir dan memberikan doa restu pada acara pernikahan kami:</p>
+        <p class="intro-text">
+          Dengan memohon rahmat dan ridho Allah SWT,<br />
+          serta tanpa mengurangi rasa hormat, kami bermaksud<br />
+          mengundang Bapak/Ibu/Saudara/i untuk berkenan hadir dan<br />
+          memberikan doa restu pada acara pernikahan kami:
+        </p>
       </div>
 
       <!-- Bride -->
@@ -138,7 +155,7 @@
           <img class="oval-flower" src="assets/images/c5136c58d6660044334aba2a3fcf6dce.png" alt="" aria-hidden="true" />
         </div>
         <div class="person-info">
-          <h3 class="person-name">Falinsa Almayda Muhaling</h3>
+          <h3 class="person-name person-name--single">Falinsa Almayda Muhaling</h3>
           <p class="person-parent">Putri Pertama dari<br />Bapak Sumartono Muhaling<br />&amp; Ibu Linda Farida</p>
         </div>
       </div>
@@ -148,8 +165,8 @@
       <!-- Groom -->
       <div class="person person--right scroll-reveal">
         <div class="person-info">
-          <h3 class="person-name">Faris Abdullah Mohammed Al Sharabi</h3>
-          <p class="person-parent">Putra Pertama dari<br />Bapak Abdullah Mohammed Ghaleb Al Sharabi<br />&amp; Ibu Elly Rosmawati</p>
+          <h3 class="person-name"><span class="person-name--single">Faris Abdullah Mohammed</span><br />Al Sharabi</h3>
+          <p class="person-parent">Putra Pertama dari<br />Bapak Abdullah Mohammed<br />Ghaleb Al Sharabi &amp; Ibu Elly Rosmawati</p>
         </div>
         <div class="oval-photo">
           <!-- Ganti src dengan foto mempelai pria -->
@@ -164,29 +181,21 @@
     <!-- SECTION 5: EVENT / ACARA -->
     <section id="event-section" class="event-section" aria-label="Detail Acara">
       <div class="event-block scroll-reveal">
-        <h2 class="event-title">Akad Nikah</h2>
-        <p class="event-time">Minggu, 31 Januari 2027<br />08:00 WIB</p>
-        <div class="event-divider" aria-hidden="true"><span>✦</span></div>
-        <p class="event-venue">The Kamalaya</p>
-        <p class="event-address">Jl. Ir. H. Djuanda No. 319B, Dago,<br />Kec. Coblong, Kota Bandung</p>
-      </div>
-
-      <div class="event-block scroll-reveal">
-        <h2 class="event-title">Resepsi</h2>
+        <h2 class="event-title">Akad Nikah<br />&amp;<br /><span class="event-resepsi">Resepsi</span></h2>
         <p class="event-time">Minggu, 31 Januari 2027<br />11:00-14:00 WIB</p>
-        <div class="event-divider" aria-hidden="true"><span>✦</span></div>
         <p class="event-venue">The Kamalaya</p>
+        <div class="event-divider" aria-hidden="true"><span>✦</span></div>
         <p class="event-address">Jl. Ir. H. Djuanda No. 319B, Dago,<br />Kec. Coblong, Kota Bandung</p>
       </div>
 
-      <a class="maps-btn scroll-reveal" href="https://maps.google.com/?q=The+Kamalaya+Jl.+Ir.+H.+Djuanda+No.+319B+Bandung" target="_blank" rel="noopener">Google Maps</a>
+      <a class="maps-btn scroll-reveal" href="https://maps.app.goo.gl/nemPvKUUCvDp3PZZ9" target="_blank" rel="noopener">Google Maps</a>
     </section>
 
     <!-- SECTION 6: COUNTDOWN & DRESS CODE -->
     <section id="countdown-section" class="countdown-section" aria-label="Hitung Mundur">
       <div class="lace-top" aria-hidden="true"></div>
       <h2 class="countdown-title scroll-reveal">Our Forever Begins In:</h2>
-      <div class="countdown scroll-reveal" data-target="2027-01-31T08:00:00+07:00">
+      <div class="countdown scroll-reveal" data-target="2027-01-31T11:00:00+07:00">
         <div class="cd-item"><span class="cd-num" data-unit="days">00</span><span class="cd-label">Days</span></div>
         <span class="cd-sep">:</span>
         <div class="cd-item"><span class="cd-num" data-unit="hours">00</span><span class="cd-label">Hours</span></div>
@@ -198,14 +207,18 @@
     </section>
 
     <section id="dresscode-section" class="dresscode-section" aria-label="Dress Code">
-      <h2 class="dresscode-title scroll-reveal">Dress Code:</h2>
-      <img class="dresscode-ornament scroll-reveal" src="assets/images/dresscode.png" alt="" aria-hidden="true" />
+      <h2 class="dresscode-title scroll-reveal" style="transform: translateX(-10px);">Dresscode</h2>
+      <!-- <img class="dresscode-ornament scroll-reveal" src="assets/images/dresscode.png" alt="" aria-hidden="true" /> -->
       <div class="swatches scroll-reveal">
-        <div class="swatch" style="--c:#fde0d4;--t:#e9a58d"><span class="swatch-dot"></span><span class="swatch-name">peach</span></div>
-        <div class="swatch" style="--c:#d9ecfd;--t:#8fb3e0"><span class="swatch-dot"></span><span class="swatch-name">powder blue</span></div>
-        <div class="swatch" style="--c:#8b6a55;--t:#7a5c49"><span class="swatch-dot"></span><span class="swatch-name">brown</span></div>
-        <div class="swatch" style="--c:#fff6d2;--t:#e8d08e"><span class="swatch-dot"></span><span class="swatch-name">butter yellow</span></div>
+        <div class="swatch" style="--c:#fde0d4;--t:#6e4a36"><span class="swatch-dot"><span class="swatch-name">peach</span></span></div>
+        <div class="swatch" style="--c:#d9ecfd;--t:#4b6b8f"><span class="swatch-dot"><span class="swatch-name">powder<br />blue</span></span></div>
+        <div class="swatch" style="--c:#8b6a55;--t:#fdfaf2"><span class="swatch-dot"><span class="swatch-name">brown</span></span></div>
+        <div class="swatch" style="--c:#fff6d2;--t:#7c6a3a"><span class="swatch-dot"><span class="swatch-name">butter<br />yellow</span></span></div>
       </div>
+      <p class="dresscode-note scroll-reveal">
+        Kami akan senang jika Anda berkenan mengenakan<br />
+        warna-warna pilihan diatas atau warna cerah lainnya selain warna hijau.
+      </p>
       <div class="lace-brown" aria-hidden="true"></div>
     </section>
 
@@ -213,7 +226,9 @@
     <section id="rsvp-section" class="rsvp-section" aria-label="RSVP dan Ucapan">
       <div class="rsvp-card scroll-reveal">
         <h2 class="rsvp-title">Rsvp &amp; Wishes</h2>
-        <p class="rsvp-desc">Dengan penuh hormat, kami mohon kesediaan Bapak/Ibu/Saudara/i untuk memberikan konfirmasi kehadiran serta ucapan kepada kedua mempelai.</p>
+        <p class="rsvp-desc">
+          Dengan penuh hormat, kami mohon kesediaan<br/> Bapak/Ibu/Saudara/i untuk memberikan konfirmasi<br/> kehadiran serta ucapan kepada kedua mempelai.
+        </p>
 
         <form id="rsvp-form" class="rsvp-form">
           <label for="rsvp-name">Nama Lengkap</label>
@@ -248,8 +263,12 @@
         <!-- SECTION 8: WEDDING GIFT -->
         <div id="gift-section" class="gift-section scroll-reveal" aria-label="Wedding Gift">
           <h2 class="gift-title">Wedding Gift</h2>
-          <img class="gift-flower" src="assets/images/b85236b6-8e90-41bd-8f2a-db2fe9a9a247.svg" alt="" aria-hidden="true" />
-          <p class="gift-desc">Doa restu dan kehadiran Anda merupakan karunia yang sangat berarti bagi kami. Namun, jika memberi adalah ungkapan tanda kasih, Anda dapat memberi melalui dibawah ini.</p>
+          <img class="gift-flower" src="assets/images/gift-kado.png" alt="" aria-hidden="true" />
+          <p class="gift-desc">
+            Doa restu dan kehadiran Anda merupakan karunia yang sangat<br/> 
+            berarti bagi kami. Namun, jika memberi adalah ungkapan tanda<br/> 
+            kasih, Anda dapat memberi melalui dibawah ini.
+          </p>
 
           <div class="gift-bank-row">
             <div class="gift-bank-info">
@@ -260,13 +279,14 @@
             <button type="button" id="copy-rekening-btn" class="gift-btn" data-copy="2820676338">Copy</button>
           </div>
 
-          <p class="gift-physical-desc">Dan bisa mengirimkan hadiah dalam bentuk fisik melalui alamat di bawah serta konfirmasi ke nomor berikut:</p>
+          <p class="gift-physical-desc">Dan bisa mengirimkan hadiah dalam bentuk fisik melalui<br/> alamat di bawah serta konfirmasi ke nomor berikut:</p>
 
-          <p class="gift-venue">THE KAMALAYA</p>
-          <p class="gift-address">Jl. Ir. H. Djuanda No. 319B, Dago,<br />Kec. Coblong, Kota Bandung</p>
+          <!-- <p class="gift-venue">Dan bisa mengirimkan hadiah dalam bentuk fisik melalui<br/> alamat di bawah serta konfirmasi ke nomor berikut:</p> -->
+          <p class="gift-address">Jl. Bangbayang No. 13B, Dago,<br/> Kec. Coblong, Kota Bandung</p>
 
-          <a class="gift-btn gift-telp-btn" href="https://wa.me/6289662194639" target="_blank" rel="noopener">No Telp</a>
+          <a class="gift-btn gift-telp-btn" href="https://wa.me/6289656184748" target="_blank" rel="noopener">Yeni - +6289656184748</a>
         </div>
+        <img class="gift-hanging-flower" src="assets/images/bunga-1.webp" alt="" aria-hidden="true" />
       </div>
     </section>
 
@@ -305,7 +325,12 @@
     <!-- SECTION 10: CLOSING / PENUTUP -->
     <section id="closing-section" class="closing-section" aria-label="Penutup">
       <div class="closing-content scroll-reveal">
-        <p class="closing-text">Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dalam hari bahagia kami. Terimakasih atas segala ucapan dan yang diberikan kepada kedua mempelai.</p>
+        <p class="closing-text">
+          Merupakan suatu kehormatan dan kebahagiaan bagi kami<br/> 
+          apabila Bapak/Ibu/Saudara/i berkenan hadir dalam hari<br/> 
+          bahagia kami. Terimakasih atas segala ucapan dan yang<br/> 
+          diberikan kepada kedua mempelai.
+        </p>
         <h2 class="closing-names">Falin &amp; Faris</h2>
       </div>
     </section>
@@ -317,6 +342,6 @@
   </audio>
   <button id="music-toggle" class="music-toggle hidden" type="button" aria-label="Toggle Musik">🔊</button>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=1"></script>
 </body>
 </html>
